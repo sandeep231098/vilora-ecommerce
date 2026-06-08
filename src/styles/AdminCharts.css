@@ -1,0 +1,68 @@
+.vilora-admin-charts {
+  margin: 45px 0;
+}
+
+.vilora-charts-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.vilora-charts-header h2 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.vilora-charts-header p {
+  color: gray;
+}
+
+.vilora-charts-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 25px;
+}
+
+.vilora-chart-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.vilora-chart-card h3 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.vilora-chart-empty {
+  min-height: 220px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: gray;
+  text-align: center;
+}
+
+body.dark .vilora-chart-card {
+  background: #1e293b;
+  color: white;
+}
+
+body.dark .vilora-charts-header p,
+body.dark .vilora-chart-empty {
+  color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .vilora-charts-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,54 @@
+.vilora-orders-page {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.vilora-orders-page h1 {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.vilora-orders-grid {
+  display: grid;
+  gap: 25px;
+}
+
+.vilora-orders-empty {
+  min-height: 70vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 30px;
+}
+
+.vilora-orders-empty h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.vilora-orders-empty p {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+.vilora-orders-empty button {
+  padding: 14px 28px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #2563eb;
+  color: white;
+
+  font-weight: 700;
+  cursor: pointer;
+}
+
+body.dark .vilora-orders-empty p {
+  color: #cbd5e1;
+}

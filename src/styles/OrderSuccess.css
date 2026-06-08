@@ -1,0 +1,84 @@
+.success-container {
+  min-height: 80vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.success-card {
+  width: 500px;
+  max-width: 100%;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 35px rgba(
+      0,
+      0,
+      0,
+      0.12
+    );
+}
+
+.success-icon {
+  font-size: 80px;
+
+  margin-bottom: 20px;
+}
+
+.success-card h1 {
+  color: #16a34a;
+
+  margin-bottom: 15px;
+}
+
+.success-card p {
+  color: #555;
+
+  margin-bottom: 12px;
+
+  line-height: 1.6;
+}
+
+.success-card button {
+  margin-top: 15px;
+
+  padding: 14px 28px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #2563eb;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.success-card button:hover {
+  transform: translateY(-3px);
+}
+
+body.dark .success-card {
+  background: #1e293b;
+  color: white;
+}
+
+body.dark .success-card p {
+  color: #cbd5e1;
+}

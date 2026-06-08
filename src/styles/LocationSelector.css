@@ -1,0 +1,30 @@
+.vilora-location-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  padding: 8px 12px;
+
+  border-radius: 12px;
+}
+
+.vilora-location-icon {
+  font-size: 16px;
+}
+
+.vilora-location-select {
+  background: transparent;
+  color: white;
+
+  border: none;
+  outline: none;
+
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vilora-location-select option {
+  color: #0f172a;
+}

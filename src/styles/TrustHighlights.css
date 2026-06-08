@@ -1,0 +1,51 @@
+.vilora-trust-highlights {
+  width: 90%;
+  margin: 35px auto 70px;
+
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+
+  gap: 22px;
+}
+
+.vilora-trust-card {
+  background: #1e293b;
+
+  padding: 28px;
+
+  border-radius: 22px;
+
+  text-align: center;
+
+  color: white;
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.18);
+
+  transition: 0.3s;
+}
+
+.vilora-trust-card:hover {
+  transform: translateY(-7px);
+}
+
+.vilora-trust-card span {
+  font-size: 2.5rem;
+
+  display: block;
+
+  margin-bottom: 14px;
+}
+
+.vilora-trust-card h3 {
+  margin-bottom: 10px;
+
+  color: #38bdf8;
+}
+
+.vilora-trust-card p {
+  color: #cbd5e1;
+
+  line-height: 1.6;
+}

@@ -1,0 +1,52 @@
+ .notfound-container {
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.notfound-container h1 {
+  font-size: 8rem;
+
+  color: #2563eb;
+
+  margin-bottom: 10px;
+}
+
+.notfound-container h2 {
+  font-size: 2.5rem;
+
+  margin-bottom: 15px;
+}
+
+.notfound-container p {
+  color: gray;
+
+  margin-bottom: 25px;
+}
+
+.notfound-container button {
+  padding: 14px 30px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #2563eb;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+body.dark .notfound-container p {
+  color: #cbd5e1;
+} 
