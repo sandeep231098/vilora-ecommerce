@@ -62,8 +62,4 @@ npm run dev
 - Order Tracking
 - AI Product Recommendations
 
-## Developer
-
-Raj Singh
-
 Built from scratch as a personal full-stack development project to practice modern React development and UI design.
