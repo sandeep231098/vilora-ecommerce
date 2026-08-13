@@ -44,8 +44,6 @@ VILORA is a modern premium e-commerce web application built from scratch using R
 
 ## Installation
 
-```bash
-git clone https://github.com/rajsingh2781979/vilora-ecommerce.git
 
 cd vilora-ecommerce
 
